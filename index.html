@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master OPIc Exam Simulator - Luyện Thi OPIc Thực Tế (6 Levels)</title>
+  <script>
+    (function () {
+      var s = window.location.search || '';
+      var valid = false;
+      try {
+        var p = new URLSearchParams(s);
+        valid = p.has('khanhopic');
+      } catch (e) {}
+      if (!valid && s.toLowerCase().indexOf('khanhopic') !== -1) {
+        valid = true;
+      }
+      if (!valid) {
+        document.write('<style>html,body{background:#fff!important;display:none!important;}</style>');
+        if (window.stop) {
+          try { window.stop(); } catch (err) {}
+        }
+        document.addEventListener('DOMContentLoaded', function () {
+          document.documentElement.innerHTML = '<head><title></title></head><body style="background:#fff;"></body>';
+        });
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="brand-icon">OP</div>
+        <div class="brand-text">
+          <h1>MASTER OPIC SIMULATOR</h1>
+          <p>Mô phỏng thi OPIc 15 câu theo cấu trúc thật: mỗi lần thi là một bộ đề khác nhau</p>
+        </div>
+      </div>
+      <nav class="nav-tabs">
+        <button class="nav-btn active" data-tab="exam-tab">
+          <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z" />
+          </svg>
+          Phòng Thi 15 Câu
+        </button>
+        <button class="nav-btn" data-tab="bank-tab">
+          <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
+          Ngân Hàng <span id="bank-tab-count">89</span> Đề
+        </button>
+        <button class="nav-btn" data-tab="guide-tab">
+          <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Cẩm Nang 6 Level
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Wrapper -->
+  <main class="main-wrapper">
+
+    <!-- =======================================================
+         TAB 1: THI THỬ OPIC 15 CÂU (EXAM SIMULATION)
+         ======================================================= -->
+    <section id="exam-tab" class="tab-view active">
+
+      <!-- Wizard Progress Steps -->
+      <div class="exam-wizard-steps">
+        <div class="wizard-step active" id="step-nav-1"><span>1</span> Khảo Sát (Survey)</div>
+        <div class="wizard-step" id="step-nav-2"><span>2</span> Chọn Cấp Độ (Level)</div>
+        <div class="wizard-step" id="step-nav-3"><span>3</span> Kiểm Tra Thiết Bị</div>
+        <div class="wizard-step" id="step-nav-4"><span>4</span> Phòng Thi OPIc (15 Câu)</div>
+        <div class="wizard-step" id="step-nav-5"><span>5</span> Báo Cáo Kết Quả</div>
+      </div>
+
+      <!-- WIZARD STEP 1: BACKGROUND SURVEY -->
+      <div id="wizard-step-1" class="wizard-page card">
+        <div style="margin-bottom: 1.5rem;">
+          <h2 style="font-size: 1.35rem; color: #1e3a8a; margin-bottom: 0.35rem;">Bước 1: Background Survey (Bảng Khảo
+            Sát Nền Tảng)</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">
+            Giống bài thi OPIc thật: máy chọn ngẫu nhiên các câu combo, role-play dựa trên lựa chọn của bạn. Mỗi lần bấm thi sẽ ra một bộ 15 câu khác nhau.
+          </p>
+        </div>
+
+                <div class="survey-section">
+          <div class="survey-title">Phần 1-1. Bạn hiện đang làm gì?</div>
+          <div class="options-chip-group" data-group="occupation">
+            <div class="chip-option selected" data-val="business">Đi làm (có việc làm / kinh doanh)</div>
+            <div class="chip-option" data-val="student">Học sinh / Sinh viên</div>
+            <div class="chip-option" data-val="none">Không đi làm, không đi học</div>
+          </div>
+        </div>
+
+        <div class="survey-section">
+          <div class="survey-title">Phần 1-2. Bạn có tham gia lớp học nào trong 5 năm gần đây không?</div>
+          <div class="options-chip-group" data-group="classes">
+            <div class="chip-option" data-val="yes">Có (khóa học, trường lớp, lớp ngoại ngữ...)</div>
+            <div class="chip-option selected" data-val="no">Không</div>
+          </div>
+        </div>
+
+        <div class="survey-section">
+          <div class="survey-title">Phần 1-3. Bạn đang sống ở đâu?</div>
+          <div class="options-chip-group" data-group="housing">
+            <div class="chip-option selected" data-val="family">Sống cùng gia đình (nhà riêng / căn hộ)</div>
+            <div class="chip-option" data-val="alone">Sống một mình</div>
+            <div class="chip-option" data-val="roommate">Sống chung với bạn cùng phòng / Ký túc xá</div>
+          </div>
+        </div>
+
+        <div style="margin: 1.5rem 0 0.5rem; font-size: 0.95rem; font-weight: 700; color: #1e3a8a;">
+          Phần 2: Chọn từ 12 hoạt động trở lên trong 4 nhóm bên dưới (quy chế khảo sát OPIc)
+        </div>
+
+        <div class="survey-section">
+          <div class="survey-title">Giải trí (Leisure activities):</div>
+          <div class="options-chip-group" data-group="leisure">
+            <div class="chip-option selected" data-val="movies">Xem phim</div>
+            <div class="chip-option selected" data-val="parks">Đi công viên</div>
+            <div class="chip-option" data-val="concerts">Xem hòa nhạc / biểu diễn</div>
+            <div class="chip-option" data-val="camping">Cắm trại</div>
+            <div class="chip-option selected" data-val="beach">Đi biển</div>
+            <div class="chip-option" data-val="cafes">Cà phê / quán cà phê</div>
+            <div class="chip-option" data-val="shopping">Mua sắm</div>
+            <div class="chip-option selected" data-val="tv">Xem truyền hình</div>
+          </div>
+        </div>
+
+        <div class="survey-section">
+          <div class="survey-title">Sở thích (Hobbies / Interests):</div>
+          <div class="options-chip-group" data-group="hobbies">
+            <div class="chip-option selected" data-val="music">Nghe nhạc</div>
+            <div class="chip-option selected" data-val="cooking">Nấu ăn</div>
+            <div class="chip-option selected" data-val="games">Chơi game điện tử</div>
+            <div class="chip-option" data-val="books">Đọc sách</div>
+            <div class="chip-option" data-val="singing">Hát / Karaoke</div>
+            <div class="chip-option" data-val="instruments">Chơi nhạc cụ</div>
+            <div class="chip-option" data-val="photography">Chụp ảnh</div>
+            <div class="chip-option" data-val="pets">Nuôi thú cưng</div>
+          </div>
+        </div>
+
+        <div class="survey-section">
+          <div class="survey-title">Thể thao (Sports):</div>
+          <div class="options-chip-group" data-group="sports">
+            <div class="chip-option selected" data-val="jogging">Chạy bộ / Đi bộ</div>
+            <div class="chip-option selected" data-val="gym">Tập gym</div>
+            <div class="chip-option selected" data-val="swimming">Bơi lội</div>
+            <div class="chip-option" data-val="yoga">Yoga</div>
+            <div class="chip-option" data-val="biking">Đạp xe</div>
+            <div class="chip-option" data-val="hiking">Leo núi / Hiking</div>
+            <div class="chip-option" data-val="soccer">Bóng đá</div>
+            <div class="chip-option" data-val="baseball">Bóng chày</div>
+            <div class="chip-option" data-val="basketball">Bóng rổ</div>
+            <div class="chip-option" data-val="golf">Golf</div>
+            <div class="chip-option" data-val="taekwondo">Võ thuật / Taekwondo</div>
+            <div class="chip-option" data-val="watch_sports">Xem thể thao chuyên nghiệp</div>
+          </div>
+        </div>
+
+        <div class="survey-section">
+          <div class="survey-title">Kỳ nghỉ & Du lịch (Vacation):</div>
+          <div class="options-chip-group" data-group="travel">
+            <div class="chip-option selected" data-val="domestic">Du lịch trong nước</div>
+            <div class="chip-option selected" data-val="overseas">Du lịch nước ngoài</div>
+            <div class="chip-option" data-val="home_vacation">Nghỉ ngơi tại nhà</div>
+            <div class="chip-option" data-val="business_trip">Đi công tác</div>
+          </div>
+        </div>
+
+        <!-- Survey Status Counter -->
+        <div id="survey-counter-box" style="margin: 1.25rem 0; padding: 0.85rem 1.2rem; background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+          <div style="font-size: 0.92rem; color: #166534; font-weight: 600;">
+            <span style="font-size: 1.1rem; margin-right: 0.35rem;">✓</span>
+            Đã chọn: <span id="survey-selected-count" style="font-weight: 800; font-size: 1.15rem; color: #15803d;">12</span> / tối thiểu 12 hoạt động
+          </div>
+          <span class="badge" id="survey-valid-badge" style="background: #dcfce7; color: #15803d; font-weight: 700;">HỢP LỆ</span>
+        </div>
+
+        <!-- Custom Topic Selector Accordion -->
+        <details id="custom-topic-details" style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 10px; padding: 0.85rem 1rem; margin-top: 1rem;">
+          <summary style="font-size: 0.92rem; font-weight: 700; color: #1e3a8a; cursor: pointer; user-select: none;">
+            Tùy chọn nâng cao: Tự chọn trực tiếp các chủ đề cụ thể trong ngân hàng đề &darr;
+          </summary>
+          <div style="margin-top: 0.75rem; font-size: 0.85rem; color: #64748b;">
+            Nếu bạn muốn luyện tập riêng các chủ đề tủ hoặc bài học cụ thể, hãy tích chọn dưới đây (để trống nếu muốn hệ thống tự bốc ngẫu nhiên theo Background Survey):
+          </div>
+          <div class="custom-topic-box" id="custom-topic-list">
+            <!-- Dynamically populated from all topics -->
+          </div>
+        </details>
+
+        <div style="display: flex; justify-content: flex-end; margin-top: 1.5rem;">
+          <button class="btn btn-primary" id="btn-survey-next">
+            Tiếp tục: Chọn Cấp Độ &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- WIZARD STEP 2: SELECT LEVEL -->
+      <div id="wizard-step-2" class="wizard-page card" style="display: none;">
+        <div style="margin-bottom: 1.5rem;">
+          <h2 style="font-size: 1.35rem; color: #1e3a8a; margin-bottom: 0.35rem;">Bước 2: Chọn Cấp Độ Mục Tiêu
+            (Self-Assessment)</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">
+            Chọn 1 trong 6 cấp độ thi OPIc. Hệ thống sẽ bốc bộ 15 câu hỏi có độ khó, thời lượng nói và dạng đề
+            (Role-play, Combo, Current Issues) tương ứng với tiêu chuẩn ACTFL:
+          </p>
+        </div>
+
+        <div class="level-grid">
+          <div class="level-card" data-level="NH">
+            <div class="level-badge-large badge badge-nh">NH</div>
+            <div class="level-title">Novice High</div>
+            <div class="level-desc">Mức 1-2: Trả lời câu ngắn, câu hỏi mô tả đơn giản về gia đình, nhà cửa, thời gian
+              nói 45s/câu.</div>
+          </div>
+          <div class="level-card" data-level="IL">
+            <div class="level-badge-large badge badge-il">IL</div>
+            <div class="level-title">Intermediate Low</div>
+            <div class="level-desc">Mức 3: Nói được các câu hoàn chỉnh, thói quen thường nhật, thời gian nói 60s/câu.
+            </div>
+          </div>
+          <div class="level-card selected" data-level="IM">
+            <div class="level-badge-large badge badge-im">IM</div>
+            <div class="level-title">Intermediate Mid</div>
+            <div class="level-desc">Mức 3-4: Trình độ phổ biến nhất (IM1-IM3). Giao tiếp tốt, kể quá khứ, Role-play hỏi
+              thông tin, 90s/câu.</div>
+          </div>
+          <div class="level-card" data-level="IH">
+            <div class="level-badge-large badge badge-ih">IH</div>
+            <div class="level-title">Intermediate High</div>
+            <div class="level-desc">Mức 4-5: Nói lưu loát, kể chuyện quá khứ có cảm xúc, xử lý sự cố Role-play câu 12,
+              120s/câu.</div>
+          </div>
+          <div class="level-card" data-level="AL">
+            <div class="level-badge-large badge badge-al">AL</div>
+            <div class="level-title">Advanced Low</div>
+            <div class="level-desc">Mức 5-6: Điểm tối đa bài OPIc chuẩn. Trình bày đoạn văn dài, dùng thành ngữ, so sánh
+              phức tạp, 120s/câu.</div>
+          </div>
+          <div class="level-card" data-level="AH">
+            <div class="level-badge-large badge badge-ah">AH</div>
+            <div class="level-title">Advanced High</div>
+            <div class="level-desc">Mức 6 (Gần Superior): Luận bàn các vấn đề xã hội, văn hóa, tranh luận thời sự (câu
+              14, 15), 150s/câu.</div>
+          </div>
+        </div>
+
+        <div class="section-box" id="level-detail-box" style="margin-top: 1rem;">
+          <h4 id="level-detail-name" style="color: #1e3a8a; margin-bottom: 0.35rem;">Intermediate Mid (IM1, IM2, IM3)
+          </h4>
+          <p id="level-detail-desc" style="font-size: 0.9rem; color: #475569;"></p>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; margin-top: 1.5rem;">
+          <button class="btn btn-outline" id="btn-level-back">&larr; Quay lại Khảo sát</button>
+          <button class="btn btn-primary" id="btn-level-next">Tiếp tục: Kiểm tra Thiết Bị &rarr;</button>
+        </div>
+      </div>
+
+      <!-- WIZARD STEP 3: HARDWARE CHECK -->
+      <div id="wizard-step-3" class="wizard-page card" style="display: none;">
+        <div style="margin-bottom: 1.5rem;">
+          <h2 style="font-size: 1.35rem; color: #1e3a8a; margin-bottom: 0.35rem;">Bước 3: Kiểm Tra Microphone & Tai Nghe
+          </h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem;">
+            Bài thi OPIc yêu cầu bạn nghe câu hỏi tiếng Anh từ giám khảo ảo Ava và thu âm câu trả lời trực tiếp:
+          </p>
+        </div>
+
+        <div class="device-check-grid">
+
+          <div class="section-box">
+            <div class="section-box-title">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+              </svg>
+              1. Thử âm thanh giám khảo ảo Ava
+            </div>
+            <p style="font-size: 0.85rem; color: #64748b; margin-bottom: 1rem;">Bấm nút dưới để nghe giọng nói tiếng Anh
+              mẫu của Ava qua trình duyệt của bạn:</p>
+            <button class="btn btn-outline" id="btn-test-audio">
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+              </svg>
+              Nghe thử giọng Ava
+            </button>
+          </div>
+
+          <div class="section-box">
+            <div class="section-box-title">
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z" />
+              </svg>
+              2. Kiểm tra Microphone & Thu âm
+            </div>
+            <p style="font-size: 0.85rem; color: #64748b; margin-bottom: 1rem;">Cấp quyền Microphone để ghi âm và đo
+              sóng âm thanh thời gian thực:</p>
+            <button class="btn btn-outline" id="btn-test-mic">
+              <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              Bật & Kiểm tra Mic
+            </button>
+            <div id="mic-status-msg" style="margin-top: 0.5rem; font-size: 0.85rem; font-weight: 600;"></div>
+          </div>
+
+        </div>
+
+        <div class="section-box" style="background: #fffbeb; border-color: #fde68a;">
+          <h4 style="color: #92400e; margin-bottom: 0.35rem; display: flex; align-items: center; gap: 0.5rem;">
+            <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Quy định trong phòng thi OPIc thực tế:
+          </h4>
+          <ul style="padding-left: 1.25rem; font-size: 0.85rem; color: #78350f; line-height: 1.6;">
+            <li>Bài thi gồm <strong>15 câu</strong>, tổng thời gian <strong>40 phút</strong>. Câu 1 là giới thiệu bản thân; câu 2-10 là 3 combo (mỗi combo 3 câu cùng chủ đề); câu 11-13 là Role-play; câu 14-15 là câu so sánh / nâng cao.</li>
+            <li>Ava đọc câu hỏi một lần, sau đó hệ thống <strong>tự động ghi âm</strong>. Bạn có thể nhấn <strong>Replay</strong> để nghe lại <strong>1 lần duy nhất</strong> cho mỗi câu.</li>
+            <li>Không có đồng hồ đếm ngược cho từng câu. Hãy nói tự nhiên và bấm <strong>NEXT</strong> khi trả lời xong (tối đa 3 phút/câu).</li>
+            <li>Không thể quay lại câu trước. Hết 40 phút bài thi tự động kết thúc.</li>
+          </ul>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; margin-top: 1.5rem;">
+          <button class="btn btn-outline" id="btn-hardware-back">&larr; Chọn lại Level</button>
+          <button class="btn btn-primary" id="btn-start-exam"
+            style="background: #10b981; font-size: 1.05rem; padding: 0.75rem 2rem;">
+            BẮT ĐẦU THI (15 CÂU - 40 PHÚT) &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- WIZARD STEP 4: REAL OPIc EXAM ROOM INTERFACE -->
+      <div id="wizard-step-4" class="wizard-page" style="display: none;">
+
+        <div class="exam-room-container">
+
+          <!-- Top Bar -->
+          <div class="exam-top-bar">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+              <span class="exam-progress-badge" id="exam-q-counter">QUESTION 1 / 15</span>
+              <span class="badge badge-type" id="exam-q-type-badge">Warm-up</span>
+              <span class="exam-combo-tag" id="exam-combo-tag">Combo: Giới thiệu bản thân</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 0.75rem;">
+              <span style="font-size: 0.85rem; color: #94a3b8;">Thời gian còn lại:</span>
+              <span class="badge" id="exam-total-timer" style="background:#0f172a; color:#fbbf24; font-weight:700; font-variant-numeric: tabular-nums;">40:00</span>
+              <span style="font-size: 0.85rem; color: #94a3b8;">Mục tiêu:</span>
+              <span class="badge badge-im" id="exam-current-target-level">IM</span>
+            </div>
+          </div>
+
+          <!-- Body with Ava on Left & Candidate Stage on Right -->
+          <div class="exam-screen-body">
+
+            <!-- Ava Left Column -->
+            <div class="ava-avatar-panel">
+              <div class="avatar-circle" id="ava-circle">
+                <div class="avatar-face">
+                  <!-- SVG Avatar Graphic -->
+                  <svg width="90" height="90" viewBox="0 0 100 100" fill="none">
+                    <circle cx="50" cy="50" r="45" fill="#bae6fd" />
+                    <!-- Hair -->
+                    <path d="M25 45 C25 22, 75 22, 75 45 C75 30, 25 30, 25 45 Z" fill="#0369a1" />
+                    <path d="M22 45 C22 65, 30 75, 30 75 C25 65, 23 55, 22 45 Z" fill="#0369a1" />
+                    <path d="M78 45 C78 65, 70 75, 70 75 C75 65, 77 55, 78 45 Z" fill="#0369a1" />
+                    <!-- Head -->
+                    <circle cx="50" cy="52" r="28" fill="#fed7aa" />
+                    <!-- Eyes -->
+                    <circle cx="41" cy="48" r="3.5" fill="#0f172a" />
+                    <circle cx="59" cy="48" r="3.5" fill="#0f172a" />
+                    <circle cx="42" cy="46" r="1.2" fill="#fff" />
+                    <circle cx="60" cy="46" r="1.2" fill="#fff" />
+                    <!-- Eyebrows -->
+                    <path d="M37 42 Q42 40 45 42" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
+                    <path d="M55 42 Q58 40 63 42" stroke="#0f172a" stroke-width="2" stroke-linecap="round" />
+                    <!-- Smile/Mouth (animates) -->
+                    <path id="ava-mouth" d="M42 62 Q50 69 58 62" stroke="#b91c1c" stroke-width="2.5" fill="#fff"
+                      stroke-linecap="round" />
+                    <!-- Headset -->
+                    <path d="M22 50 C20 30, 80 30, 78 50" stroke="#475569" stroke-width="3" fill="none" />
+                    <rect x="20" y="47" width="5" height="12" rx="2" fill="#0284c7" />
+                    <rect x="75" y="47" width="5" height="12" rx="2" fill="#0284c7" />
+                    <path d="M23 58 Q32 68 40 66" stroke="#475569" stroke-width="2" fill="none" />
+                    <circle cx="41" cy="66" r="3" fill="#0284c7" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="ava-name">Ava (ACTFL Examiner)</div>
+              <div class="ava-status" id="ava-status-text">
+                <span class="ava-status-dot"></span>
+                <span>Đang đọc câu hỏi...</span>
+              </div>
+
+              <div class="replay-box">
+                <button class="btn-replay" id="btn-replay-question">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                  </svg>
+                  REPLAY QUESTION (<span id="replay-countdown">1</span> lần)
+                </button>
+                <div class="replay-hint">Chỉ được nghe lại 1 lần cho mỗi câu (Chuẩn thi thật)</div>
+
+                <button class="btn-replay btn-replay-unlimited" id="btn-replay-unlimited" style="margin-top: 0.75rem;">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                  </svg>
+                  REPLAY QUESTION AGAIN
+                </button>
+                <div class="replay-hint" style="color: #38bdf8;">Nghe lại không giới hạn số lần (Luyện tập)</div>
+              </div>
+            </div>
+
+            <!-- Right: Candidate Stage -->
+            <div class="candidate-stage">
+
+              <!-- Question Box -->
+              <div class="question-box">
+                <div class="question-title" id="exam-topic-title">CHỦ ĐỀ: GIỚI THIỆU BẢN THÂN</div>
+                <div class="question-text-en" id="exam-q-text-en">Loading question...</div>
+
+                <!-- Toggle Translate -->
+                <div style="margin-top: 0.4rem;">
+                  <button id="btn-show-translate"
+                    style="background: none; border: none; color: #64748b; font-size: 0.78rem;
+                           cursor: pointer; padding: 0.2rem 0; display: inline-flex; align-items: center;
+                           gap: 0.3rem; text-decoration: underline; text-underline-offset: 3px;">
+                    🌐 Xem dịch tiếng Việt
+                  </button>
+                </div>
+                <div class="question-text-vn" id="exam-q-text-vn"
+                  style="display: none;">Bản dịch câu hỏi tiếng Việt...</div>
+              </div>
+
+              <!-- Speaking & Timer Panel -->
+              <div class="speaking-status-panel">
+
+                <div class="timer-group">
+                  <!-- Prep / Speak Timer -->
+                  <div class="timer-circle-widget" id="exam-timer-widget">
+                    <span id="exam-timer-val">00:00</span>
+                    <span class="timer-label" id="exam-timer-label">LISTEN</span>
+                  </div>
+                  <div>
+                    <div id="exam-state-text" style="font-weight: 700; font-size: 0.95rem; color: #f59e0b;">AVA ĐANG ĐỌC
+                      CÂU HỎI</div>
+                    <div style="font-size: 0.78rem; color: #94a3b8;" id="exam-state-sub">Ava đang đọc câu hỏi
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Wave Visualizer Canvas -->
+                <div class="visualizer-wrapper">
+                  <canvas id="waveCanvas" width="300" height="48"></canvas>
+                </div>
+
+                <div class="rec-indicator" id="rec-indicator" style="visibility: hidden;">
+                  <span class="rec-dot"></span>
+                  <span>RECORDING</span>
+                </div>
+              </div>
+
+              <!-- Live Speech-to-Text Transcript -->
+              <div class="live-transcript-box" id="live-transcript-box">
+                <div class="label">Live Voice Transcript (Nhận diện giọng nói):</div>
+                <div id="transcript-content">Hệ thống sẽ tự động chuyển giọng nói thành văn bản khi bạn trả lời...</div>
+              </div>
+
+              <!-- Suggestion Panel -->
+              <div id="suggestion-wrap" style="margin-top: 0.65rem;">
+                <button id="btn-show-suggestion"
+                  style="background: none; border: 1px dashed #38bdf8; color: #38bdf8; border-radius: 8px;
+                         padding: 0.42rem 1rem; font-size: 0.82rem; cursor: pointer; display: flex;
+                         align-items: center; gap: 0.4rem; transition: background 0.2s;">
+                  <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                  </svg>
+                  💡 Gợi ý trả lời (Show Suggestion)
+                </button>
+                <div id="suggestion-box"
+                  style="display: none; margin-top: 0.6rem; background: #0f2a44; border: 1px solid #1e4976;
+                         border-left: 3px solid #38bdf8; border-radius: 10px; padding: 1rem 1.1rem;
+                         font-size: 0.85rem; color: #e2e8f0; line-height: 1.65;">
+                  <div id="suggestion-content"></div>
+                </div>
+              </div>
+
+              <!-- Bottom Controls -->
+              <div class="exam-controls">
+                <div>
+                  <button class="btn btn-outline" id="btn-quit-exam" style="color: #94a3b8; border-color: #334155;">
+                    Thoát bài thi
+                  </button>
+                </div>
+                <div style="display: flex; gap: 0.75rem;">
+                  <button class="btn btn-primary" id="btn-next-question"
+                    style="background: #2563eb; font-size: 1.05rem; padding: 0.7rem 1.8rem;">
+                    NEXT QUESTION &rarr;
+                  </button>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- WIZARD STEP 5: EXAM REPORT & AUDIO REVIEW -->
+      <div id="wizard-step-5" class="wizard-page card" style="display: none;">
+
+        <div class="report-header-banner">
+          <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">HOÀN THÀNH BÀI THI THỬ OPIC!</h2>
+          <p style="font-size: 0.95rem; opacity: 0.9;">Bạn đã hoàn thành toàn bộ 15 câu hỏi mô phỏng theo chuẩn ACTFL
+            OPIc.</p>
+
+          <div class="report-grid">
+            <div class="report-stat-card">
+              <div style="font-size: 0.85rem;">Cấp Độ Mục Tiêu</div>
+              <div class="report-stat-num" id="report-target-level">IM</div>
+            </div>
+            <div class="report-stat-card">
+              <div style="font-size: 0.85rem;">Số Câu Đã Thu Âm</div>
+              <div class="report-stat-num" id="report-answered-count">15 / 15</div>
+            </div>
+            <div class="report-stat-card">
+              <div style="font-size: 0.85rem;">Tổng Thời Gian Nói</div>
+              <div class="report-stat-num" id="report-total-speak-time">18:45</div>
+            </div>
+            <div class="report-stat-card">
+              <div style="font-size: 0.85rem;">Đánh Giá Dự Kiến</div>
+              <div class="report-stat-num" style="color: #34d399;" id="report-est-score">Đạt Chuẩn IM</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+          <h3 style="font-size: 1.25rem; color: #1e3a8a;">Xem Lại Bài Nói & So Sánh Với Bài Mẫu 15 Câu:</h3>
+          <button class="btn btn-primary" id="btn-restart-exam">Làm bài thi mới &rarr;</button>
+        </div>
+
+        <!-- 15 Questions Review List -->
+        <div id="exam-review-container">
+          <!-- Dynamically populated via JS -->
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         TAB 2: NGÂN HÀNG 71 ĐỀ THI & BÀI HỌC (QUESTION BANK)
+         ======================================================= -->
+    <section id="bank-tab" class="tab-view">
+
+      <!-- Filter Bar -->
+      <div class="filter-bar">
+
+        <div class="search-input-box">
+          <svg class="search-icon" width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <input type="text" class="search-input" id="bank-search-input"
+            placeholder="Tìm kiếm theo chủ đề, từ khóa tiếng Anh hoặc tiếng Việt...">
+        </div>
+
+        <div class="filter-row">
+          <span style="font-size: 0.88rem; font-weight: 700; color: var(--text-muted);">Lọc theo:</span>
+
+          <select class="filter-select" id="filter-level">
+            <option value="ALL">Tất cả Cấp độ (6 Levels)</option>
+            <option value="NH">Level NH (Novice High)</option>
+            <option value="IL">Level IL (Intermediate Low)</option>
+            <option value="IM">Level IM (Intermediate Mid)</option>
+            <option value="IH">Level IH (Intermediate High)</option>
+            <option value="AL">Level AL (Advanced Low)</option>
+            <option value="AH">Level AH (Advanced High)</option>
+          </select>
+
+          <select class="filter-select" id="filter-chapter">
+            <option value="ALL">Tất cả 9 Chương</option>
+            <option value="1">Chương 1: Introduction (8 đề)</option>
+            <option value="2">Chương 2: Company (11 đề)</option>
+            <option value="3">Chương 3: School (8 đề)</option>
+            <option value="4">Chương 4: Daily Life (9 đề)</option>
+            <option value="5">Chương 5: Hobbies (11 đề)</option>
+            <option value="6">Chương 6: Health & Sports (8 đề)</option>
+            <option value="7">Chương 7: Vacation & Trips (7 đề)</option>
+            <option value="8">Chương 8: Others & Society (9 đề)</option>
+            <option value="9">Chương 9: Bổ sung - Survey OPIc thật (18 đề)</option>
+          </select>
+
+          <select class="filter-select" id="filter-type">
+            <option value="ALL">Tất cả Dạng câu hỏi</option>
+            <option value="Description">Mô tả (Description)</option>
+            <option value="Routine">Thói quen / Quy trình (Routine)</option>
+            <option value="Past Experience">Trải nghiệm quá khứ (Past Exp)</option>
+            <option value="Memorable Incident">Sự cố / Kỷ niệm (Memorable)</option>
+            <option value="Comparison">So sánh (Comparison)</option>
+            <option value="Role-Play">Đóng vai tình huống (Role-Play)</option>
+            <option value="Current Issue">Vấn đề xã hội / Xu hướng (Issues)</option>
+          </select>
+
+          <span id="bank-result-counter"
+            style="margin-left: auto; font-size: 0.88rem; color: var(--text-muted); font-weight: 600;">
+            Hiển thị 89 / 89 đề thi
+          </span>
+        </div>
+
+      </div>
+
+      <!-- Topics Cards Grid -->
+      <div class="topics-grid" id="topics-grid">
+        <!-- Rendered by jQuery -->
+      </div>
+
+    </section>
+
+    <!-- =======================================================
+         TAB 3: CẨM NANG 6 LEVEL OPIC & TIÊU CHUẨN ACTFL
+         ======================================================= -->
+    <section id="guide-tab" class="tab-view">
+
+      <div class="card" style="margin-bottom: 2rem;">
+        <h2 style="font-size: 1.4rem; color: #1e3a8a; margin-bottom: 0.5rem;">Cẩm Nang Đánh Giá & Tiêu Chuẩn 6 Cấp Độ
+          OPIc (ACTFL)</h2>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+          Khác với các kỳ thi ngữ pháp trắc nghiệm, OPIc đánh giá khả năng sử dụng tiếng Anh giao tiếp thực tế và ứng
+          biến tức thì. Thí sinh được phân loại vào 6 cấp độ chính:
+        </p>
+      </div>
+
+      <div class="level-guide-card nh">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <h3 style="font-size: 1.2rem; color: #475569;">1. Level NH (Novice High)</h3>
+          <span class="badge badge-nh">Mức 1 - 2</span>
+        </div>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.5rem;">
+          <strong>Năng lực cốt lõi:</strong> Trả lời bằng các câu đơn giản rời rạc. Vốn từ vựng giới hạn ở các chủ đề
+          quen thuộc hàng ngày (gia đình, đồ vật xung quanh).
+        </p>
+        <p style="font-size: 0.85rem; color: #64748b;">
+          <strong>Chiến lược đạt điểm:</strong> Tránh im lặng quá lâu. Tập trung phát âm rõ ràng từ khóa, cấu trúc câu
+          căn bản: "S + V + O". Thời lượng nói 30 – 45s mỗi câu.
+        </p>
+      </div>
+
+      <div class="level-guide-card il">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <h3 style="font-size: 1.2rem; color: #1e40af;">2. Level IL (Intermediate Low)</h3>
+          <span class="badge badge-il">Mức 3</span>
+        </div>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.5rem;">
+          <strong>Năng lực cốt lõi:</strong> Bắt đầu tạo lập được câu hoàn chỉnh. Có thể trả lời câu hỏi mô tả và thói
+          quen thường nhật với 4 – 6 câu liên tiếp.
+        </p>
+        <p style="font-size: 0.85rem; color: #64748b;">
+          <strong>Chiến lược đạt điểm:</strong> Sử dụng các liên từ cơ bản (<em>and, but, because, when, so</em>) để
+          ghép câu dài hơn. Thời lượng nói 60s mỗi câu.
+        </p>
+      </div>
+
+      <div class="level-guide-card im">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <h3 style="font-size: 1.2rem; color: #15803d;">3. Level IM (Intermediate Mid: IM1, IM2, IM3)</h3>
+          <span class="badge badge-im">Mức 3 - 4 (Mục tiêu phổ biến nhất)</span>
+        </div>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.5rem;">
+          <strong>Năng lực cốt lõi:</strong> Giao tiếp tự nhiên trong phần lớn tình huống thực tế; hoàn thành tốt câu
+          Role-play hỏi thông tin (Câu 11); kể lại trải nghiệm trong quá khứ có bố cục.
+        </p>
+        <p style="font-size: 0.85rem; color: #64748b;">
+          <strong>Chiến lược đạt điểm:</strong> Kiểm soát chắc thì quá khứ đơn (Past Simple); phát triển câu trả lời
+          theo mô hình 3 phần (Mở bài - Thân bài - Kết bài); thời lượng nói 1:00 đến 1:30 phút mỗi câu.
+        </p>
+      </div>
+
+      <div class="level-guide-card ih">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <h3 style="font-size: 1.2rem; color: #b45309;">4. Level IH (Intermediate High)</h3>
+          <span class="badge badge-ih">Mức 4 - 5</span>
+        </div>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.5rem;">
+          <strong>Năng lực cốt lõi:</strong> Nói trôi chảy với ngữ điệu tự nhiên; xử lý xuất sắc câu Role-play giải
+          quyết sự cố phức tạp (Câu 12); kể câu chuyện quá khứ sinh động và mạch lạc.
+        </p>
+        <p style="font-size: 0.85rem; color: #64748b;">
+          <strong>Chiến lược đạt điểm:</strong> Sử dụng thì quá khứ hoàn hảo (Past simple vs Past continuous vs Present
+          perfect); dùng các cụm liên kết chỉ sự tương phản (<em>however, nevertheless, on the other hand</em>); thời
+          lượng nói 1:30 – 2:00 phút.
+        </p>
+      </div>
+
+      <div class="level-guide-card al">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <h3 style="font-size: 1.2rem; color: #b91c1c;">5. Level AL (Advanced Low)</h3>
+          <span class="badge badge-al">Mức 5 - 6 (Cấp độ tối đa OPIc thông thường)</span>
+        </div>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.5rem;">
+          <strong>Năng lực cốt lõi:</strong> Trả lời theo đoạn văn dài (paragraph-level); phản xạ tức thì trước các tình
+          huống bất ngờ; so sánh tinh tế giữa quá khứ và hiện tại.
+        </p>
+        <p style="font-size: 0.85rem; color: #64748b;">
+          <strong>Chiến lược đạt điểm:</strong> Vốn từ thành ngữ phong phú (<em>idioms, collocations</em>); ngữ pháp
+          biến hóa đa dạng (mệnh đề quan hệ, câu điều kiện, bị động); nói mạch lạc trong 2:00 – 2:30 phút.
+        </p>
+      </div>
+
+      <div class="level-guide-card ah">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+          <h3 style="font-size: 1.2rem; color: #7e22ce;">6. Level AH (Advanced High)</h3>
+          <span class="badge badge-ah">Mức 6 (Gần ngưỡng Superior)</span>
+        </div>
+        <p style="font-size: 0.9rem; color: #334155; margin-bottom: 0.5rem;">
+          <strong>Năng lực cốt lõi:</strong> Khả năng tranh luận và bảo vệ quan điểm về các vấn đề xã hội, văn hóa, thời
+          sự và chính sách trừu tượng (Câu 14, 15).
+        </p>
+        <p style="font-size: 0.85rem; color: #64748b;">
+          <strong>Chiến lược đạt điểm:</strong> Lập luận logic sắc bén theo mô hình Nguyên nhân - Hậu quả - Biện pháp
+          giải quyết (Cause - Effect - Solution); sử dụng các cấu trúc ngữ pháp cao cấp như Đảo ngữ (Inversion), Giả
+          định (Subjunctive).
+        </p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =======================================================
+       MODAL DRAWER: CHI TIẾT BÀI HỌC & LUYỆN NÓI ĐƠN LẺ
+       ======================================================= -->
+  <div class="modal-overlay" id="topic-detail-modal">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-im" id="modal-level-badge">IM</span>
+          <span class="badge badge-type" id="modal-type-badge">Description</span>
+          <h3 id="modal-title" style="margin-top: 0.35rem; font-size: 1.2rem; color: #1e3a8a;">Topic Title</h3>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn">&times;</button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Question Box -->
+        <div class="section-box" style="border-left: 4px solid #2563eb;">
+          <div style="font-size: 0.75rem; font-weight: 700; color: #64748b; text-transform: uppercase;">CÂU HỎI THI:
+          </div>
+          <div id="modal-question-en" style="font-size: 1.15rem; font-weight: 700; color: #0f172a; margin: 0.35rem 0;">
+            Question text</div>
+          <div id="modal-question-vn" style="font-size: 0.9rem; color: #475569; font-style: italic;">Question VN
+            translation</div>
+          <div style="margin-top: 0.75rem;">
+            <button class="btn btn-outline btn-sm" id="modal-btn-speak-q">
+              <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+              </svg>
+              Nghe phát âm câu hỏi
+            </button>
+            <button class="btn btn-primary btn-sm" id="modal-btn-practice-now" style="margin-left: 0.5rem;">
+              <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z" />
+              </svg>
+              Luyện nói câu này
+            </button>
+          </div>
+        </div>
+
+        <!-- Sample Answer -->
+        <div class="section-box">
+          <div class="section-box-title">
+            <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            Bài Trả Lời Mẫu (Sample Answer)
+          </div>
+          <div id="modal-sample-answer"
+            style="font-size: 0.95rem; color: #1e293b; white-space: pre-line; line-height: 1.65;"></div>
+          <div style="margin-top: 0.75rem;">
+            <button class="btn btn-outline btn-sm" id="modal-btn-read-sample">
+              <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+              </svg>
+              Nghe đọc bài mẫu
+            </button>
+          </div>
+        </div>
+
+        <!-- Development of Ideas -->
+        <div class="section-box">
+          <div class="section-box-title">Dàn Ý Triển Khai (Development of Ideas)</div>
+          <div id="modal-ideas-list" style="font-size: 0.9rem; color: #475569;"></div>
+        </div>
+
+        <!-- Vocabulary & Idioms -->
+        <div class="section-box">
+          <div class="section-box-title">Từ Vựng & Thành Ngữ Trọng Tâm</div>
+          <div id="modal-vocab-list" style="font-size: 0.9rem; color: #334155;"></div>
+        </div>
+
+        <!-- Useful Expressions -->
+        <div class="section-box">
+          <div class="section-box-title">Mẫu Câu Hữu Ích (Useful Expressions)</div>
+          <div id="modal-useful-expressions" style="font-size: 0.88rem; color: #334155;"></div>
+        </div>
+
+        <!-- Grammar Pointer -->
+        <div class="section-box">
+          <div class="section-box-title">Điểm Ngữ Pháp Quan Trọng (Grammar Pointer)</div>
+          <div id="modal-grammar-pointer" style="font-size: 0.9rem; color: #334155; white-space: pre-line;"></div>
+        </div>
+
+        <!-- Discussion Points (Combo questions) -->
+        <div class="section-box">
+          <div class="section-box-title">Các Câu Hỏi Mở Rộng / Combo Khác (Discussion Points)</div>
+          <div id="modal-discussion-points" style="font-size: 0.9rem; color: #334155;"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="jquery.min.js"></script>
+  <script src="opic_data.js"></script>
+  <script src="opic_extra.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mẹo & Bí Quyết Khảo Sát OPIc (Background Survey Hacks) - Master OPIc</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .note-container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .note-hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0369a1 100%);
+      color: #fff;
+      padding: 2.5rem 2rem;
+      border-radius: 16px;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .note-hero h1 {
+      font-size: 1.85rem;
+      margin-bottom: 0.65rem;
+      font-weight: 800;
+    }
+
+    .note-hero p {
+      font-size: 1rem;
+      color: #bae6fd;
+      line-height: 1.6;
+    }
+
+    .note-card {
+      background: #fff;
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 1.75rem;
+      margin-bottom: 1.75rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .note-card h2 {
+      font-size: 1.35rem;
+      color: #1e3a8a;
+      margin-bottom: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 1rem 0;
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .comparison-table th {
+      background: #0f172a;
+      color: #fff;
+      padding: 0.85rem 1rem;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    .comparison-table td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    .comparison-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .highlight-badge-easy {
+      background: #dcfce7;
+      color: #15803d;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      display: inline-block;
+      font-size: 0.8rem;
+    }
+
+    .highlight-badge-hard {
+      background: #fee2e2;
+      color: #b91c1c;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      display: inline-block;
+      font-size: 0.8rem;
+    }
+
+    .tip-box {
+      background: #fffbeb;
+      border-left: 5px solid #f59e0b;
+      padding: 1rem 1.25rem;
+      border-radius: 0 10px 10px 0;
+      margin: 1.25rem 0;
+      font-size: 0.92rem;
+      color: #78350f;
+      line-height: 1.6;
+    }
+
+    .tip-box strong {
+      color: #92400e;
+    }
+
+    .strategy-list {
+      padding-left: 1.35rem;
+      margin: 0.75rem 0;
+      line-height: 1.7;
+      color: #334155;
+    }
+
+    .strategy-list li {
+      margin-bottom: 0.5rem;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #2563eb;
+      color: #fff;
+      padding: 0.65rem 1.35rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+
+    .back-btn:hover {
+      background: #1d4ed8;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 768px) {
+      .note-container {
+        padding: 0 0.65rem;
+        margin: 1rem auto;
+      }
+      .note-hero {
+        padding: 1.5rem 1rem;
+        border-radius: 12px;
+        margin-bottom: 1.25rem;
+      }
+      .note-hero h1 {
+        font-size: 1.35rem;
+      }
+      .note-card {
+        padding: 1rem 0.85rem;
+        margin-bottom: 1.25rem;
+        border-radius: 10px;
+      }
+      .comparison-table {
+        min-width: 540px;
+        font-size: 0.85rem;
+      }
+      .comparison-table th, .comparison-table td {
+        padding: 0.65rem 0.75rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand">
+        <div class="brand-icon">OP</div>
+        <div class="brand-text">
+          <h1>MASTER OPIC SIMULATOR</h1>
+          <p>Cẩm nang & Bí quyết làm khảo sát Background Survey OPIc</p>
+        </div>
+      </div>
+      <nav class="nav-tabs">
+        <a href="index.html?khanhopic" class="nav-btn" style="text-decoration: none;">
+          <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          Quay Lại Phòng Thi
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="note-container">
+
+    <!-- Hero Banner -->
+    <div class="note-hero">
+      <h1>BÍ QUYẾT KHẢO SÁT NỀN TẢNG (BACKGROUND SURVEY HACKS)</h1>
+      <p>
+        Tại sao chọn <strong>"Học sinh / Sinh viên"</strong> hoặc <strong>"Không đi làm"</strong> trong bài khảo sát lại
+        giúp đề thi dễ thở hơn rất nhiều?
+        Tổng hợp chiến lược làm Survey và mẹo né các chủ đề khó để đạt điểm tối đa OPIc (IM, IH, AL).
+      </p>
+    </div>
+
+    <!-- Section 1: Nhận định thực tế -->
+    <div class="note-card">
+      <h2>
+        <svg width="22" height="22" fill="none" stroke="#2563eb" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        1. Nhận Định: Có Đúng Chọn "Học Sinh / Sinh Viên" Đề Dễ Hơn Không?
+      </h2>
+      <p style="color: #334155; line-height: 1.65; margin-bottom: 1rem;">
+        <strong>Câu trả lời là: HOÀN TOÀN CHÍNH XÁC!</strong> Mặc dù hệ thống thuật toán ACTFL vẫn chấm điểm dựa trên độ
+        trôi chảy (Fluency), ngữ pháp (Grammar) và phát âm (Pronunciation), nhưng việc lựa chọn nghề nghiệp trong bước
+        khảo sát ban đầu sẽ quyết định <strong>nhóm chủ đề và trường từ vựng (Vocabulary Field)</strong> mà giám khảo ảo
+        Ava sẽ hỏi bạn.
+      </p>
+
+      <div class="table-responsive">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th style="width: 20%;">Mục khảo sát</th>
+            <th style="width: 40%;">Dạng câu hỏi giám khảo Ava sẽ hỏi</th>
+            <th style="width: 40%;">Độ khó từ vựng & Áp lực trả lời</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <strong>1. Đang đi làm tại doanh nghiệp</strong><br>
+              <span class="highlight-badge-hard">Đề khó & Phức tạp</span>
+            </td>
+            <td>
+              • Miêu tả cấu trúc công ty, ngành nghề hoạt động.<br>
+              • Quan hệ đồng nghiệp, phong cách quản lý của sếp.<br>
+              • Kể về dự án đầu tiên hoặc dự án quan trọng gần đây.<br>
+              • <em>Role-play:</em> Gọi đàm phán giải quyết hợp đồng lỗi, xin sếp lùi deadline dự án công ty.
+            </td>
+            <td>
+              • Đòi hỏi vốn từ chuyên ngành kinh doanh & công sở: <em>corporate culture, performance appraisal, budget
+                constraints, meet deadlines, client dispute, project milestone...</em><br>
+              • Đòi hỏi lập luận logic, tính chuyên nghiệp cao.
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <strong>2. Học sinh / Sinh viên</strong><br>
+              <span class="highlight-badge-easy">Đề gần gũi & Dễ thở</span>
+            </td>
+            <td>
+              • Miêu tả khuôn viên trường đại học, lớp học, thư viện.<br>
+              • Kể về thầy cô giáo yêu thích hoặc bạn cùng lớp.<br>
+              • Khóa học, môn học chuyên ngành hoặc câu lạc bộ.<br>
+              • <em>Role-play:</em> Gọi điện xin đổi ca học, gọi thư viện hỏi thủ tục mượn sách.
+            </td>
+            <td>
+              • Vốn từ vựng đời sống rất quen thuộc từ thời đi học: <em>campus, classmates, professors, assignments,
+                midterm exams, tuition fee, library, presentation...</em><br>
+              • Dễ dùng thì quá khứ đơn và cấu trúc quen thuộc để nói lưu loát.
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <strong>3. Không đi làm / Đã tốt nghiệp > 5 năm</strong><br>
+              <span class="highlight-badge-easy">Chiến thuật né tuyệt đối</span>
+            </td>
+            <td>
+              • <strong>KHÓA HOÀN TOÀN</strong> cả câu hỏi công ty lẫn trường học!<br>
+              • Máy tính buộc phải rút câu hỏi từ các chủ đề sở thích cá nhân: Nhà cửa, Xem phim, Nghe nhạc, Thể thao,
+              Du lịch.
+            </td>
+            <td>
+              • Vốn từ vựng giải trí thông dụng.<br>
+              • Thí sinh có thể học thuộc lòng các "Script" (kịch bản tủ) chuẩn bị từ trước để nói trơn tru đạt ngay
+              <strong>IM3 / IH / AL</strong>!
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <div class="tip-box">
+        <strong>Lưu ý quan trọng của kỳ thi ACTFL OPIc:</strong><br>
+        Hệ thống thi OPIc <strong>hoàn toàn không kiểm tra thẻ sinh viên, bằng đại học hay hợp đồng lao động</strong>
+        của bạn. Mục đích duy nhất của bài khảo sát là cung cấp ngữ cảnh để bạn phô diễn khả năng nói tiếng Anh. Do đó,
+        việc bạn chọn "Sinh viên" hay "Không đi làm" là hoàn toàn hợp lệ và là quyền tự do lựa chọn của thí sinh!
+      </div>
+
+      <!-- ========================================================
+           DANH SÁCH CÂU HỎI BỊ HỎI KHI CHỌN "ĐI LÀM" (CHƯƠNG 2)
+           ======================================================== -->
+      <div style="margin-top: 2rem; border-top: 2px dashed #cbd5e1; padding-top: 1.5rem;">
+        <h3 style="font-size: 1.2rem; color: #b91c1c; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+          <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          Danh Sách 11 Câu Hỏi Thực Tế Khi Chọn "Đi Làm Tại Doanh Nghiệp" (Chương 2)
+        </h3>
+        <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+          Nếu bạn tích vào mục <em>"Đi làm tại doanh nghiệp/công ty"</em>, giám khảo ảo Ava sẽ rút ngẫu nhiên các câu hỏi sau đây vào các cụm Combo 2-4 hoặc Role-play:
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 1. Description of company</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Mô tả (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "You indicated in the survey that you work. Please give me a description of the company you work for. What is the name of the company and what kind of business does it do? Give me a detailed description of your company."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy miêu tả chi tiết về công ty nơi bạn đang làm việc: tên công ty, ngành nghề kinh doanh chính và quy mô hoạt động.
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 2. Normal workday</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Thói quen (Routine)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Tell me a little bit about your work. What is your normal workday like? Please describe your typical day at the office with as much detail as possible."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Một ngày làm việc điển hình tại văn phòng của bạn diễn ra như thế nào từ sáng đến khi tan sở?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 3. Colleague or boss</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Mô tả người (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Tell me a little bit about a colleague or the boss you are working with. What kind of person is he or she?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy kể về một người đồng nghiệp hoặc cấp trên/sếp mà bạn đang làm việc cùng. Tính cách và phong cách làm việc của họ ra sao?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 4. Office</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Mô tả không gian (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Where is your office located? Can you tell me what your office or work space looks like with as much detail as possible?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Văn phòng của bạn nằm ở đâu? Không gian và trang thiết bị làm việc của văn phòng trông như thế nào?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 5. Dress code</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">So sánh (Comparison)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Do you have a dress code in your company? Are you allowed to wear casual clothing at work? Which do you prefer, casual or formal office attire?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Công ty bạn có quy định về trang phục không? Bạn thích mặc đồ thoải mái (casual) hay đồ công sở lịch sự (formal) hơn?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 6. Going to the office</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Quy trình (Routine)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Tell me how you get from your house to work everyday from beginning to end. How long does it usually take you to get to work?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy kể quá trình bạn đi làm từ nhà tới công ty mỗi ngày từ đầu đến cuối: dùng phương tiện gì và mất bao lâu?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 7. Lunch</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Thói quen (Routine)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Where do you usually eat lunch and who do you have lunch with at work? Do you use the cafeteria in the company or do you go out for lunch? Tell me with as much as you can about lunch time at work."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Bạn thường ăn trưa ở đâu và với ai khi đi làm? Bạn ăn ở canteen công ty hay ra ngoài ăn?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 8. Difficult situation at work</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Sự cố đáng nhớ (Memorable Incident)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Have you met any difficult situation at work? Please tell me a little bit about what it was and how you overcame it."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Bạn đã từng gặp phải sự cố hoặc tình huống khó khăn nào trong công việc chưa? Điều gì đã xảy ra và bạn giải quyết nó ra sao?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 9. Achievement at work</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Trải nghiệm quá khứ (Past Experience)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Tell me a little bit about the achievement that you have made in your work. How did you contribute to it and does your company have any reward system for it?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy kể về một thành tựu/thành tích bạn đã đạt được trong công việc. Bạn đóng góp ra sao và công ty có chính sách khen thưởng thế nào?
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 10. Role play: Informing client about vacation</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Đóng vai (Role-Play)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "You will go on a vacation for one week and now you have to leave a voice message and inform one of your major clients about it. Explain your situation and leave your contact details."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: [Đóng vai] Bạn sắp đi nghỉ phép 1 tuần và cần để lại tin nhắn thoại thông báo cho đối tác/khách hàng lớn về chuyến đi và để lại thông tin liên lạc thay thế.
+            </div>
+          </div>
+
+          <div style="background: #fff5f5; border: 1px solid #fecaca; border-left: 4px solid #ef4444; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #991b1b; font-size: 0.95rem;">Câu 11. Role play: Introducing a new product to clients</strong>
+              <span class="badge" style="background:#fee2e2; color:#b91c1c; font-size: 0.75rem;">Đóng vai (Role-Play)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "I’d like to give you a situation and ask you to act it out. You are working for a motor company and now you are presenting your company’s new car in a fair. Please introduce your product briefly to the other clients."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: [Đóng vai] Bạn làm việc cho một hãng sản xuất ô tô và đang thuyết trình giới thiệu mẫu xe mới tại hội chợ/triển lãm. Hãy giới thiệu ngắn gọn sản phẩm đó cho khách hàng.
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ========================================================
+           DANH SÁCH CÂU HỎI BỊ HỎI KHI CHỌN "SINH VIÊN" (CHƯƠNG 3)
+           ======================================================== -->
+      <div style="margin-top: 2rem; border-top: 2px dashed #cbd5e1; padding-top: 1.5rem;">
+        <h3 style="font-size: 1.2rem; color: #1e40af; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+          <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+          Danh Sách 8 Câu Hỏi Thực Tế Khi Chọn "Học Sinh / Sinh Viên" (Chương 3)
+        </h3>
+        <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+          Nếu bạn chọn <em>"Học sinh / Sinh viên đại học"</em>, các câu hỏi combo sẽ nhẹ nhàng hơn rất nhiều và chỉ xoay quanh các đề quen thuộc sau:
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 1. School and Major</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Mô tả (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Tell me a little bit about your school and what you majored in."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy kể cho tôi nghe về ngôi trường đại học của bạn và chuyên ngành bạn đã theo học.
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 2. Favorite subject</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Mô tả (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Could you tell me a little bit about your favorite subject in college? How did you get to like that subject and which area were you interested in studying?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Môn học yêu thích nhất của bạn thời đại học là gì? Vì sao bạn lại thích môn học đó và bạn quan tâm đến lĩnh vực nào?
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 3. Teacher you respect the most</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Mô tả người (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Could you please tell me about the teacher you respected in your school? When did you meet him/her and how did he/she influence you?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy kể về người thầy/cô giáo mà bạn kính trọng nhất ở trường. Bạn gặp họ khi nào và họ đã truyền cảm hứng/ảnh hưởng đến bạn như thế nào?
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 4. The most memorable event during school life</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Kỷ niệm (Memorable Incident)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "I would like to know about a memorable event that happened to you during your school life. When was it? What exactly happened? Tell me about your experience with as much detail as possible."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy kể về một kỷ niệm hoặc sự kiện đáng nhớ nhất từng xảy ra với bạn thời còn đi học: khi nào, việc gì đã xảy ra và cảm xúc của bạn?
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 5. Part-time job</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Quá khứ (Past Experience)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Have you ever had a part-time job during your school days? Can you tell me about it?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Bạn đã từng làm công việc làm thêm (part-time) nào thời còn đi học chưa? Hãy kể chi tiết về công việc đó.
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 6. Volunteer work</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Quá khứ (Past Experience)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Have you ever done any volunteer work during your schooldays? What kind of work did you join and why do you think it was so important?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Bạn đã từng tham gia hoạt động tình nguyện nào thời sinh viên chưa? Công việc gì và vì sao bạn thấy nó có ý nghĩa quan trọng?
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 7. Normal school day</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Thói quen (Routine)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "I would like to hear about your normal school day. What do you do when you don't have classes? Where do you usually study? Tell me as much as you can."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Một ngày đi học điển hình của bạn diễn ra như thế nào? Những lúc không có tiết học bạn thường làm gì và tự học ở đâu?
+            </div>
+          </div>
+
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 8. Role Play: Inquiring about TOEIC class</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Đóng vai (Role-Play)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Imagine that you want to take a TOEIC class in the summer. Call a school and ask three or four questions about it."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: [Đóng vai] Hãy tưởng tượng bạn muốn đăng ký một khóa học TOEIC vào mùa hè. Hãy gọi điện tới trung tâm/trường học và đặt 3 đến 4 câu hỏi chi tiết về lớp học.
+            </div>
+          </div>
+
+          <!-- === CÁC CÂU BỔ SUNG TỪ THI THỰC TẾ === -->
+
+          <!-- Campus description -->
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 9. Campus description — Khuôn viên trường</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Mô tả (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Please tell me about your school or university. What does the campus look like, and where do you spend most of your time when you are there?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy miêu tả khuôn viên trường/đại học của bạn trông như thế nào và bạn thường dành thời gian ở khu vực nào nhất?
+            </div>
+          </div>
+
+          <!-- Library description -->
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 10. Library — Thư viện trường</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Mô tả (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "You indicated that you use the library. Can you describe the library at your school? What does it look like, what facilities does it have, and how often do you go there?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Hãy miêu tả thư viện trường bạn: trông như thế nào, có những tiện nghi gì và bạn đến đó bao lâu một lần?
+            </div>
+          </div>
+
+          <!-- Library problem/incident -->
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 11. Problem at the library — Sự cố tại thư viện ⚡</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Kỷ niệm (Memorable Incident)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Tell me about a problem or unexpected situation you experienced at the library. What went wrong, and how did you handle it?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Kể về một sự cố hoặc tình huống bất ngờ bạn từng gặp ở thư viện. Chuyện gì đã xảy ra và bạn đã xử lý như thế nào?
+            </div>
+          </div>
+
+          <!-- Club description -->
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 12. Club / Extracurricular — Câu lạc bộ sinh viên</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Mô tả (Description)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "You indicated that you participate in clubs. What kind of club are you in? Describe the club, how often you meet, and what members usually do together."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Bạn có tham gia câu lạc bộ nào ở trường không? Hãy miêu tả CLB đó, lịch họp và các hoạt động thường làm cùng nhau.
+            </div>
+          </div>
+
+          <!-- Club memorable event -->
+          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-left: 4px solid #3b82f6; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e40af; font-size: 0.95rem;">Câu 13. Memorable club activity — Hoạt động CLB đáng nhớ</strong>
+              <span class="badge" style="background:#dbeafe; color:#1e40af; font-size: 0.75rem;">Kỷ niệm (Memorable Incident)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Tell me about a memorable activity or project you did with your club members. What was the event, what did you do, and how did you feel about it?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Kể về một hoạt động hoặc sự kiện đáng nhớ nhất mà bạn đã tham gia cùng các thành viên CLB. Bạn cảm thấy thế nào?
+            </div>
+          </div>
+
+          <!-- Role-Play complication -->
+          <div style="background: #dbeafe; border: 1px solid #93c5fd; border-left: 4px solid #2563eb; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e3a8a; font-size: 0.95rem;">Câu 14. Role Play (sự cố) — Xin vắng mặt buổi hoạt động CLB</strong>
+              <span class="badge" style="background:#bfdbfe; color:#1e3a8a; font-size: 0.75rem;">Đóng vai xử lý sự cố (Role-Play)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Oh no, something came up and you cannot attend the upcoming club event. Call the club manager, explain your situation, and offer an alternative solution."
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: [Đóng vai — xử lý sự cố] Có việc đột xuất và bạn không thể tham dự buổi hoạt động CLB. Hãy gọi điện cho ban quản lý CLB, giải thích lý do (2–3 lý do) và đề xuất giải pháp thay thế.
+            </div>
+          </div>
+
+          <!-- Advanced discussion Q15 -->
+          <div style="background: #dbeafe; border: 1px solid #93c5fd; border-left: 4px solid #2563eb; border-radius: 8px; padding: 0.85rem 1rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+              <strong style="color: #1e3a8a; font-size: 0.95rem;">Câu 15. Advanced discussion (IM+) — Thách thức của sinh viên hiện đại</strong>
+              <span class="badge" style="background:#bfdbfe; color:#1e3a8a; font-size: 0.75rem;">Vấn đề hiện tại (Current Issue)</span>
+            </div>
+            <div style="font-weight: 600; color: #0f172a; font-size: 0.92rem; margin-bottom: 0.25rem;">
+              Q: "Nowadays, many students balance part-time jobs, club activities, and heavy course loads. What are the biggest challenges students face, and what advice would you give them?"
+            </div>
+            <div style="font-size: 0.85rem; color: #475569; font-style: italic;">
+              Dịch: Ngày nay sinh viên phải cân bằng giữa làm thêm, hoạt động CLB và học tập nặng nề. Những thách thức lớn nhất là gì và bạn sẽ khuyên gì? <em>(Thường xuất hiện ở Q14–Q15 cho thí sinh IM trở lên)</em>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 2: Chiến lược chọn 12 mục Background Survey -->
+    <div class="note-card">
+      <h2>
+        <svg width="22" height="22" fill="none" stroke="#2563eb" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        2. Chiến Lược Chọn 12 Hoạt Động Background Survey
+      </h2>
+      <p style="color: #334155; line-height: 1.65;">
+        Trong Background Survey, bạn phải chọn ít nhất 12 hoạt động trong 4 nhóm: giải trí, sở thích, thể thao và du lịch (Phần 2). Mỗi lần thi, máy sẽ bốc ngẫu nhiên các combo và role-play dựa trên lựa chọn này. Dưới đây là
+        bộ combo chuẩn được các cao thủ OPIc khuyến nghị để tối ưu hóa sự trùng lặp ý tưởng:
+      </p>
+
+      <ul class="strategy-list">
+        <li>
+          <strong>Nhóm Nơi ở:</strong> Chọn <em>"Sống một mình trong căn hộ (Living alone)"</em> hoặc <em>"Sống cùng gia
+            đình"</em>.<br>
+          <span style="font-size: 0.85rem; color: #64748b;">&rarr; Câu hỏi sẽ xoay quanh: Miêu tả căn phòng, đồ nội thất
+            yêu thích, thói quen dọn dẹp hoặc sự cố hỏng hóc trong nhà (đèn hỏng, mất nước) - rất dễ chuẩn bị từ
+            vựng.</span>
+        </li>
+        <li>
+          <strong>Nhóm Sở thích có tính tương đồng cao:</strong><br>
+          • <em>Xem phim (Watching movies)</em> + <em>Xem truyền hình / Xem show (Watching TV/Documentary)</em>.<br>
+          • <em>Nghe nhạc (Listening to music)</em> + <em>Đi hát Karaoke / Xem hòa nhạc (Concerts)</em>.<br>
+          • <em>Nấu ăn (Cooking)</em> + <em>Đi ăn nhà hàng / Mua sắm tạp hóa (Shopping)</em>.<br>
+          <span style="font-size: 0.85rem; color: #64748b;">&rarr; <strong>Mẹo vàng:</strong> Bạn chỉ cần chuẩn bị 1
+            kịch bản về nghệ sĩ/thể loại yêu thích (ví dụ: Maroon 5 hoặc phim Avengers) là có thể áp dụng chéo cho cả 3
+            chủ đề!</span>
+        </li>
+        <li>
+          <strong>Nhóm Thể thao nhẹ nhàng (Không yêu cầu am hiểu luật đấu):</strong><br>
+          • Chọn <em>Đi dạo công viên (Walking in parks)</em>, <em>Chạy bộ (Jogging)</em>, <em>Tập Gym (Working out at
+            the gym)</em>.<br>
+          <span style="font-size: 0.85rem; color: #64748b;">&rarr; Tránh chọn: Bóng đá, Bóng rổ, Đánh gôn (Golf) nếu bạn
+            không nắm vững từ vựng chuyên môn về vị trí thi đấu, trọng tài, luật việt vị, điểm chấp.</span>
+        </li>
+        <li>
+          <strong>Nhóm Kỳ nghỉ & Du lịch:</strong><br>
+          • Chọn <em>Du lịch nội địa (Domestic trips)</em> + <em>Du lịch quốc tế (Overseas trips)</em> + <em>Cắm trại
+            (Camping)</em>.<br>
+          <span style="font-size: 0.85rem; color: #64748b;">&rarr; Dễ chuẩn bị kịch bản về: Khách sạn, bãi biển, đồ ăn
+            đặc sản, hành lý bị thất lạc (câu sự cố câu 13).</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ============================================================
+         CHAPTER 1 — Introduction (Giới thiệu bản thân & xung quanh)
+         ============================================================ -->
+    <div class="note-card" style="border-left: 5px solid #8b5cf6;">
+      <h2 style="color:#6d28d9;">
+        <svg width="22" height="22" fill="none" stroke="#8b5cf6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A13.937 13.937 0 0112 16c2.5 0 4.847.655 6.879 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        Danh Sách 8 Câu Hỏi — Chương 1: Giới Thiệu Bản Thân &amp; Môi Trường Sống
+      </h2>
+      <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+        Chương 1 xuất hiện trong <strong>mọi hồ sơ thi</strong> — dù bạn chọn Đi làm hay Sinh viên. Đây là các câu hỏi mô tả cơ bản nhất, thường nằm trong combo đầu hoặc xen kẽ giữa các phần.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-left:4px solid #8b5cf6; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#6d28d9; font-size:0.95rem;">Câu 1. Family — Gia đình</strong>
+            <span class="badge" style="background:#ede9fe; color:#6d28d9; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me a little bit about your family.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy kể cho tôi nghe một chút về gia đình của bạn.</p>
+        </div>
+
+        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-left:4px solid #8b5cf6; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#6d28d9; font-size:0.95rem;">Câu 2. Strengths and Weaknesses — Điểm mạnh &amp; yếu</strong>
+            <span class="badge" style="background:#ede9fe; color:#6d28d9; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me about your strengths and weaknesses.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy cho tôi biết về điểm mạnh và điểm yếu của bạn.</p>
+        </div>
+
+        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-left:4px solid #8b5cf6; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#6d28d9; font-size:0.95rem;">Câu 3. Place Where You Live — Nơi bạn sống</strong>
+            <span class="badge" style="background:#ede9fe; color:#6d28d9; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me about where you live. Where is it located and what is it famous for? Describe your place with as much detail as possible.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy kể về nơi bạn sống. Nơi đó ở đâu và có gì nổi tiếng? Hãy miêu tả chi tiết nhất có thể.</p>
+        </div>
+
+        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-left:4px solid #8b5cf6; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#6d28d9; font-size:0.95rem;">Câu 4. House — Ngôi nhà</strong>
+            <span class="badge" style="background:#ede9fe; color:#6d28d9; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me about the house that you live in. What does it look like? Please describe it with as much detail as possible.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy miêu tả ngôi nhà bạn đang ở trông như thế nào chi tiết nhất có thể.</p>
+        </div>
+
+        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-left:4px solid #8b5cf6; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#6d28d9; font-size:0.95rem;">Câu 5. Best Friend — Người bạn thân nhất</strong>
+            <span class="badge" style="background:#ede9fe; color:#6d28d9; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me a little bit about yourself and your best friend.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy kể cho tôi một chút về bạn và người bạn thân nhất của bạn.</p>
+        </div>
+
+        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-left:4px solid #8b5cf6; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#6d28d9; font-size:0.95rem;">Câu 6. Neighbors — Hàng xóm</strong>
+            <span class="badge" style="background:#ede9fe; color:#6d28d9; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Can you describe your neighbors with as much detail as possible? How often do you see them? What do you like to do with them and what do you usually talk about?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thể miêu tả hàng xóm của bạn chi tiết không? Bạn gặp họ bao lâu một lần và thường nói chuyện gì?</p>
+        </div>
+
+        <div style="background:#f5f3ff; border:1px solid #ddd6fe; border-left:4px solid #8b5cf6; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#6d28d9; font-size:0.95rem;">Câu 7. Pet — Thú cưng</strong>
+            <span class="badge" style="background:#ede9fe; color:#6d28d9; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You indicated in the survey that you have a pet. Can you describe your pet for me? How do you take care of your pet?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có nuôi thú cưng không? Hãy miêu tả thú cưng của bạn và cách bạn chăm sóc nó.</p>
+        </div>
+
+        <div style="background:#ede9fe; border:1px solid #c4b5fd; border-left:4px solid #7c3aed; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#5b21b6; font-size:0.95rem;">Câu 8. Role Play — Phỏng vấn xin việc</strong>
+            <span class="badge" style="background:#ddd6fe; color:#5b21b6; font-size:0.75rem;">Đóng vai (Role-Play)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You are being interviewed for a new job which you've been looking for. Please explain why you want this position and why you are the most appropriate person.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đang được phỏng vấn cho công việc mới mà bạn hằng mong ước. Hãy giải thích vì sao bạn muốn công việc này và vì sao bạn là người phù hợp nhất.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============================================================
+         CHAPTER 4 — Daily Life (Cuộc sống hàng ngày)
+         ============================================================ -->
+    <div class="note-card" style="border-left: 5px solid #10b981;">
+      <h2 style="color:#065f46;">
+        <svg width="22" height="22" fill="none" stroke="#10b981" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        Danh Sách 9 Câu Hỏi — Chương 4: Cuộc Sống Hàng Ngày (Daily Life)
+      </h2>
+      <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+        Các câu hỏi về sinh hoạt thường ngày: nhà ở, mua sắm, cuối tuần, ăn uống, lễ hội gia đình và cách giải tỏa stress — xuất hiện nhiều trong combo Q5–Q7 hoặc Q8–Q10.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 1. Living Arrangement — Sắp xếp chỗ ở</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">So sánh (Comparison)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you live with your family, alone or with a roommate? Tell me the merits and demerits of your living arrangement.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đang sống một mình, với gia đình hay bạn cùng phòng? Điểm thuận lợi và bất lợi là gì?</p>
+        </div>
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 2. After Work / School — Thời gian sau giờ làm/học</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> How do you spend your time after work or school? Can you describe what you do with your family or friends during weekdays?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thường dành thời gian sau giờ làm hoặc giờ học như thế nào trong các ngày trong tuần?</p>
+        </div>
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 3. Weekends — Cuối tuần</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> How do you spend your time during weekends? Can you tell me about what you do on the weekend?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thường làm gì vào các ngày cuối tuần? Hãy chia sẻ các hoạt động của bạn.</p>
+        </div>
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 4. Shopping Mall — Trung tâm thương mại</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Could you describe a shopping mall which you visit frequently? Where is it located and when do you go there?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy miêu tả trung tâm thương mại mà bạn thường xuyên ghé thăm: vị trí, thời điểm bạn đến đó.</p>
+        </div>
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 5. Parks — Công viên</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you like to go to parks? Pick one of the parks that you often visit and tell me where it is located and what it looks like.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thích đi công viên không? Hãy chọn một công viên bạn hay đến và miêu tả nó cùng các hoạt động ở đó.</p>
+        </div>
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 6. Family Ceremony — Lễ/tiệc gia đình</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">Trải nghiệm (Past Experience)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Have you ever participated in any family ceremony recently? Tell me a little bit about it.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Gần đây bạn có tham gia buổi lễ/tiệc gia đình nào không (thôi nôi, sinh nhật, cưới hỏi)? Hãy kể về sự kiện đó.</p>
+        </div>
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 7. Parents' Love — Tình yêu thương của cha mẹ</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you remember when you felt that your parents loved you the most? When was it and how did you appreciate it?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có nhớ khoảnh khắc nào bạn cảm nhận được tình yêu thương của cha mẹ sâu sắc nhất không?</p>
+        </div>
+
+        <div style="background:#ecfdf5; border:1px solid #a7f3d0; border-left:4px solid #10b981; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#065f46; font-size:0.95rem;">Câu 8. Stress Relief — Giải tỏa căng thẳng</strong>
+            <span class="badge" style="background:#d1fae5; color:#065f46; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> When do you feel stressed and how do you relieve your stress? What do you think the best ways of reducing stress are?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Khi nào bạn cảm thấy căng thẳng và bạn giải tỏa căng thẳng bằng cách nào tốt nhất?</p>
+        </div>
+
+        <div style="background:#d1fae5; border:1px solid #6ee7b7; border-left:4px solid #059669; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#064e3b; font-size:0.95rem;">Câu 9. Role Play — Hỏi về đợt giảm giá</strong>
+            <span class="badge" style="background:#a7f3d0; color:#064e3b; font-size:0.75rem;">Đóng vai (Role-Play)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Your favorite store is having a sale. Call the store and ask 3–4 questions about the sale (items on sale, discounts, duration, etc.).</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Cửa hàng yêu thích của bạn sắp giảm giá. Hãy gọi điện và hỏi 3–4 câu hỏi về đợt sale đó.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============================================================
+         CHAPTER 5 — Hobbies (Sở thích)
+         ============================================================ -->
+    <div class="note-card" style="border-left: 5px solid #f59e0b;">
+      <h2 style="color:#92400e;">
+        <svg width="22" height="22" fill="none" stroke="#f59e0b" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        Danh Sách 11 Câu Hỏi — Chương 5: Sở Thích (Hobbies &amp; Leisure)
+      </h2>
+      <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+        Đây là chương có nhiều topic nhất (11 topic). Mỗi sở thích bạn chọn trong khảo sát sẽ trở thành một combo 3 câu trong bài thi. Hãy chuẩn bị ít nhất 2–3 sở thích thật sự.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 1. Movies — Xem phim</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You indicated you like to watch movies. What kinds of movies do you like? Who do you usually watch movies with and where?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thích xem thể loại phim gì? Thường xem với ai và ở đâu?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 2. Music — Nghe nhạc</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You said you like listening to music. What kind of music do you like? Who are your favorite singers or bands?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thích nghe thể loại nhạc gì? Ca sĩ / nhóm nhạc yêu thích của bạn là ai?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 3. Concerts — Đi xem ca nhạc / hòa nhạc</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Trải nghiệm (Past Experience)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Have you ever been to a concert or a performance? Tell me about a memorable concert you have attended.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đã từng đi xem ca nhạc / hòa nhạc chưa? Kể về một buổi hòa nhạc đáng nhớ bạn đã tham dự.</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 4. Cooking — Nấu ăn</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You said you like to cook. How often do you cook? What kinds of food do you usually make and who taught you how to cook?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thích nấu ăn — bạn thường nấu món gì? Ai dạy bạn nấu ăn?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 5. Online Shopping — Mua sắm online</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">So sánh (Comparison)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you prefer shopping online or going to stores? What are the advantages and disadvantages of each?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thích mua sắm online hay đến cửa hàng trực tiếp hơn? Ưu và nhược điểm của từng hình thức là gì?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 6. Games — Chơi game</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you like playing games? What kind of games do you usually play? Do you play alone or with friends?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thích chơi game không? Thường chơi thể loại gì và chơi một mình hay với bạn bè?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 7. Reading — Đọc sách</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you like to read? What kinds of books or magazines do you prefer? Where do you usually read?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thích đọc sách không? Bạn thích đọc thể loại nào và thường đọc ở đâu?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 8. TV / Documentaries — Xem truyền hình</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you watch TV or streaming shows? What kinds of shows or documentaries do you enjoy? How often do you watch?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thường xem TV hoặc các nền tảng streaming không? Bạn thích thể loại chương trình hay phim tài liệu nào?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 9. Musical Instruments — Nhạc cụ</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you play any musical instruments? Which instrument do you play and how long have you been playing it?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có chơi nhạc cụ nào không? Bạn chơi nhạc cụ gì và đã học bao lâu rồi?</p>
+        </div>
+
+        <div style="background:#fffbeb; border:1px solid #fde68a; border-left:4px solid #f59e0b; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#92400e; font-size:0.95rem;">Câu 10. Memorable Movie / Book — Phim/sách đáng nhớ</strong>
+            <span class="badge" style="background:#fef3c7; color:#92400e; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me about the most memorable movie or book you have ever seen or read. Why was it so special to you?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Kể về bộ phim hoặc quyển sách đáng nhớ nhất bạn từng xem/đọc và lý do nó đặc biệt với bạn.</p>
+        </div>
+
+        <div style="background:#fef3c7; border:1px solid #fcd34d; border-left:4px solid #d97706; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#78350f; font-size:0.95rem;">Câu 11. Role Play — Thuê phim / Mượn sách</strong>
+            <span class="badge" style="background:#fde68a; color:#78350f; font-size:0.75rem;">Đóng vai (Role-Play)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You want to rent a movie or borrow a book. Call the store or library and ask 3–4 questions about availability, fees, and return policy.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn muốn thuê phim hoặc mượn sách. Hãy gọi điện đến cửa hàng / thư viện và đặt 3–4 câu hỏi về tình trạng sẵn có, phí và hạn trả.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============================================================
+         CHAPTER 6 — Health & Sports (Sức khỏe & Thể thao)
+         ============================================================ -->
+    <div class="note-card" style="border-left: 5px solid #0ea5e9;">
+      <h2 style="color:#0c4a6e;">
+        <svg width="22" height="22" fill="none" stroke="#0ea5e9" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        Danh Sách 8 Câu Hỏi — Chương 6: Sức Khỏe &amp; Thể Thao (Health &amp; Sports)
+      </h2>
+      <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+        Các chủ đề thể thao và sức khỏe xuất hiện thường xuyên trong combo Q8–Q10. Nếu bạn chọn "gym", "jogging", "swimming" hay bất kỳ môn thể thao nào, hãy sẵn sàng cho bộ 3 câu hỏi theo chủ đề đó.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+        <div style="background:#e0f2fe; border:1px solid #bae6fd; border-left:4px solid #0ea5e9; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 1. Gym — Tập thể dục tại phòng gym</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You indicated that you go to the gym. How often do you go? What kinds of exercises or machines do you usually use?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đi gym bao nhiêu lần một tuần? Bạn thường luyện tập bài gì hoặc dùng máy móc nào?</p>
+        </div>
+
+        <div style="background:#e0f2fe; border:1px solid #bae6fd; border-left:4px solid #0ea5e9; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 2. Jogging / Parks — Chạy bộ / Đi bộ công viên</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you enjoy jogging or walking in the park? Where do you usually go and how often? Who do you usually go with?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thích chạy bộ hay đi bộ ở công viên không? Bạn thường đến đâu và bao lâu một lần?</p>
+        </div>
+
+        <div style="background:#e0f2fe; border:1px solid #bae6fd; border-left:4px solid #0ea5e9; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 3. Swimming — Bơi lội</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you like to swim? Where do you usually swim and how often? Describe the pool or place where you swim.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thích bơi lội không? Bạn thường bơi ở đâu và bao lâu một lần? Hãy miêu tả hồ bơi đó.</p>
+        </div>
+
+        <div style="background:#e0f2fe; border:1px solid #bae6fd; border-left:4px solid #0ea5e9; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 4. Soccer / Football — Bóng đá</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you play soccer? How often do you play and where? Who do you play with?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có chơi bóng đá không? Bạn thường chơi ở đâu và với ai?</p>
+        </div>
+
+        <div style="background:#e0f2fe; border:1px solid #bae6fd; border-left:4px solid #0ea5e9; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 5. Watching Pro Sports — Xem thể thao chuyên nghiệp</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you like watching professional sports? Which sport or team do you follow and why? Do you watch it at home or in a stadium?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có thích xem thể thao chuyên nghiệp không? Bạn theo dõi đội nào/môn nào và vì sao?</p>
+        </div>
+
+        <div style="background:#e0f2fe; border:1px solid #bae6fd; border-left:4px solid #0ea5e9; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 6. Memorable Sports Experience — Kỷ niệm đáng nhớ về thể thao</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me about a memorable experience you had while playing or watching sports. What happened and why was it special?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Kể về một kỷ niệm đáng nhớ khi bạn chơi hoặc xem thể thao. Chuyện gì đã xảy ra và tại sao nó đặc biệt?</p>
+        </div>
+
+        <div style="background:#e0f2fe; border:1px solid #bae6fd; border-left:4px solid #0ea5e9; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 7. Sports Past vs. Now — So sánh thói quen tập luyện</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">So sánh (Comparison)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> How has your interest in sports or fitness changed over the years? What did you use to do and what do you do now?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Thói quen tập luyện / quan tâm đến thể thao của bạn đã thay đổi như thế nào theo năm tháng?</p>
+        </div>
+
+        <div style="background:#bae6fd; border:1px solid #7dd3fc; border-left:4px solid #0284c7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#082f49; font-size:0.95rem;">Câu 8. Role Play — Đặt lịch tập thể thao</strong>
+            <span class="badge" style="background:#e0f2fe; color:#082f49; font-size:0.75rem;">Đóng vai (Role-Play)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Call a sports center or gym to ask about membership, schedule, fees, and facilities. Ask 3–4 questions.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Gọi điện đến trung tâm thể thao hoặc phòng gym để hỏi về gói thành viên, lịch tập, học phí và cơ sở vật chất. Đặt 3–4 câu hỏi.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============================================================
+         CHAPTER 7 — Vacation & Trips (Du lịch & Nghỉ phép)
+         ============================================================ -->
+    <div class="note-card" style="border-left: 5px solid #38bdf8;">
+      <h2 style="color:#075985;">
+        <svg width="22" height="22" fill="none" stroke="#38bdf8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
+        Danh Sách 7 Câu Hỏi — Chương 7: Du Lịch &amp; Nghỉ Phép (Vacation &amp; Trips)
+      </h2>
+      <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+        Chủ đề du lịch rất phổ biến trong các combo cuối đề thi (Q8–Q13). Câu hỏi về <strong>sự cố bất ngờ</strong> (mất đồ, trễ chuyến) thường xuất hiện ở Q13 — Memorable Incident.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+        <div style="background:#f0f9ff; border:1px solid #bae6fd; border-left:4px solid #38bdf8; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#075985; font-size:0.95rem;">Câu 1. Domestic Travel — Du lịch trong nước</strong>
+            <span class="badge" style="background:#e0f2fe; color:#075985; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Where do you usually go for vacation within your country? Describe the place and what you usually do there.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thường đi du lịch trong nước ở đâu? Hãy miêu tả nơi đó và những hoạt động bạn hay làm.</p>
+        </div>
+
+        <div style="background:#f0f9ff; border:1px solid #bae6fd; border-left:4px solid #38bdf8; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#075985; font-size:0.95rem;">Câu 2. Overseas Travel — Du lịch nước ngoài</strong>
+            <span class="badge" style="background:#e0f2fe; color:#075985; font-size:0.75rem;">Trải nghiệm (Past Experience)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Have you ever traveled abroad? Which country did you visit and what did you do there? What was the most memorable part of the trip?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đã từng du lịch nước ngoài chưa? Bạn đã đến đâu và làm gì? Phần nào đáng nhớ nhất?</p>
+        </div>
+
+        <div style="background:#f0f9ff; border:1px solid #bae6fd; border-left:4px solid #38bdf8; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#075985; font-size:0.95rem;">Câu 3. Funny / Embarrassing Vacation Memory — Kỷ niệm hài hước trong kỳ nghỉ</strong>
+            <span class="badge" style="background:#e0f2fe; color:#075985; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Tell me if you had a memorable experience during your vacation. Was it funny or embarrassing and how did everything turn out in the end?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Kể về một trải nghiệm khó quên (hài hước hoặc ngượng ngùng) trong kỳ nghỉ và cách giải quyết.</p>
+        </div>
+
+        <div style="background:#f0f9ff; border:1px solid #bae6fd; border-left:4px solid #38bdf8; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#075985; font-size:0.95rem;">Câu 4. Lost Something During Trip — Mất đồ trong chuyến đi ⚡</strong>
+            <span class="badge" style="background:#e0f2fe; color:#075985; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you have any experience wherein you lost something or met a difficult situation during your trip? How did you solve it?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đã từng làm mất đồ hoặc gặp sự cố bất ngờ trong chuyến đi chưa? Bạn giải quyết thế nào? <em>(Câu này thường xuất hiện ở Q13)</em></p>
+        </div>
+
+        <div style="background:#f0f9ff; border:1px solid #bae6fd; border-left:4px solid #38bdf8; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#075985; font-size:0.95rem;">Câu 5. Camping — Cắm trại</strong>
+            <span class="badge" style="background:#e0f2fe; color:#075985; font-size:0.75rem;">Trải nghiệm (Past Experience)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Have you ever gone camping? How many times do you go camping in a year? Tell me about the most memorable camping trip you've ever gone on.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có hay đi cắm trại không? Kể về chuyến cắm trại đáng nhớ nhất mà bạn từng tham gia.</p>
+        </div>
+
+        <div style="background:#f0f9ff; border:1px solid #bae6fd; border-left:4px solid #38bdf8; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#075985; font-size:0.95rem;">Câu 6. Domestic Business Trip — Công tác trong nước</strong>
+            <span class="badge" style="background:#e0f2fe; color:#075985; font-size:0.75rem;">Thói quen (Routine)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> You indicated that you go on business trips domestically. Tell me where you usually go and what you do on those trips.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn thường đi công tác trong nước ở đâu và làm những công việc gì trong các chuyến đi đó?</p>
+        </div>
+
+        <div style="background:#e0f2fe; border:1px solid #7dd3fc; border-left:4px solid #0284c7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#0c4a6e; font-size:0.95rem;">Câu 7. Role Play — Đặt phòng khách sạn</strong>
+            <span class="badge" style="background:#bae6fd; color:#0c4a6e; font-size:0.75rem;">Đóng vai (Role-Play)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Imagine you are going to call a travel agency to book a hotel for your trip next week. Please prepare three or four questions.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn sắp đi du lịch và gọi điện đến công ty du lịch để đặt phòng khách sạn. Hãy hỏi 3–4 câu hỏi về phòng, giá, tiện nghi và chính sách hủy phòng.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ============================================================
+         CHAPTER 8 — Others & Society (Vấn đề xã hội & Tình huống khác)
+         ============================================================ -->
+    <div class="note-card" style="border-left: 5px solid #a855f7;">
+      <h2 style="color:#581c87;">
+        <svg width="22" height="22" fill="none" stroke="#a855f7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+        Danh Sách 9 Câu Hỏi — Chương 8: Vấn Đề Xã Hội &amp; Tình Huống Khác (Others &amp; Society)
+      </h2>
+      <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+        Các câu hỏi <strong>Current Issue</strong> (vấn đề thời sự) thường xuất hiện ở Q14–Q15 cho thí sinh IM trở lên. Đây cũng là phần đòi hỏi từ vựng học thuật và khả năng lập luận cao nhất.
+      </p>
+      <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 1. Unpleasant Incident in Public — Sự cố nơi công cộng</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Have you ever experienced or witnessed an unpleasant incident in a public place? Describe what happened including when it happened and who were involved.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đã từng chứng kiến hay trải qua một sự việc khó chịu ở nơi công cộng chưa? Kể chi tiết điều đã xảy ra.</p>
+        </div>
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 2. Changes in Culture — Thay đổi văn hóa 🌐</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Vấn đề hiện tại (Current Issue)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you think that your culture has changed over the last decades? Cite an example of a significant change that you think had happened.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn có nghĩ văn hóa đất nước bạn đã thay đổi trong vài thập kỷ qua không? Hãy nêu một ví dụ tiêu biểu.</p>
+        </div>
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 3. Financial Portfolio — Quản lý tài chính cá nhân 💰</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Could you please describe your financial portfolio? How much do you set aside for expenditures and savings?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy mô tả danh mục tài chính cá nhân: bạn phân bổ chi tiêu và tiết kiệm như thế nào?</p>
+        </div>
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 4. Losing Something Valuable — Mất/vỡ đồ có giá trị</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you have any experience when you lost or broke something valuable? When did it happen and how did things turn out in the end?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Bạn đã từng làm mất hoặc làm vỡ một món đồ có giá trị chưa? Mọi chuyện diễn ra và kết thúc thế nào?</p>
+        </div>
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 5. Environment Issues — Vấn đề môi trường 🌿</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Vấn đề hiện tại (Current Issue)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Have you ever thought about environment issues? What are some dangerous situations that may happen because of climate change or pollution?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Suy nghĩ của bạn về các vấn đề môi trường và biến đổi khí hậu? Những hiểm họa nào có thể xảy ra?</p>
+        </div>
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 6. Smartphone — Điện thoại thông minh 📱</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Mô tả (Description)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you have a smartphone? What functions does it have and how do you use them? Describe them in as much detail as possible.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Hãy miêu tả chiếc điện thoại thông minh của bạn: các tính năng chính và cách bạn sử dụng nó hàng ngày.</p>
+        </div>
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 7. Biggest Social Issue — Vấn đề xã hội nổi bật 📰</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Vấn đề hiện tại (Current Issue)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> What do you think is the most recent and biggest issue in your country? Is it related to a political or social issue? How do you think it can be solved?</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Vấn đề thời sự hoặc xã hội nào đang được bàn luận sôi nổi nhất ở quốc gia bạn? Theo bạn giải pháp là gì?</p>
+        </div>
+
+        <div style="background:#faf5ff; border:1px solid #e9d5ff; border-left:4px solid #a855f7; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#581c87; font-size:0.95rem;">Câu 8. Unforgettable Childhood Memory — Ký ức tuổi thơ</strong>
+            <span class="badge" style="background:#f3e8ff; color:#581c87; font-size:0.75rem;">Sự kiện đáng nhớ (Memorable)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Do you remember any significant event when you were young? What was it? Describe it with as much detail as possible.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Kể về một kỷ niệm hoặc sự kiện thời thơ ấu mà bạn không bao giờ quên.</p>
+        </div>
+
+        <div style="background:#ede9fe; border:1px solid #c4b5fd; border-left:4px solid #7c3aed; border-radius:8px; padding:0.85rem 1rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+            <strong style="color:#4c1d95; font-size:0.95rem;">Câu 9. Role Play — Phàn nàn hàng xóm làm ồn</strong>
+            <span class="badge" style="background:#ddd6fe; color:#4c1d95; font-size:0.75rem;">Đóng vai (Role-Play)</span>
+          </div>
+          <p style="font-size:0.88rem; color:#374151; margin:0 0 0.3rem;"><strong>EN:</strong> Your neighbor moved upstairs but they make a lot of noise every night. You are going to call them and ask them to be quiet.</p>
+          <p style="font-size:0.85rem; color:#6b7280; margin:0;"><strong>VN:</strong> Người hàng xóm chuyển lên tầng trên thường làm ồn vào ban đêm. Bạn hãy gọi điện phàn nàn và yêu cầu họ giữ trật tự một cách lịch sự.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Section 3: Bí quyết phân bổ thời gian & Replay -->
+    <div class="note-card">
+      <h2>
+        <svg width="22" height="22" fill="none" stroke="#2563eb" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        3. Quy Tắc Replay 1 Lần & Thời Lượng Nói Khuyên Dùng Theo Level
+      </h2>
+
+      <div style="margin-bottom: 1rem;">
+        <h3 style="font-size: 1.05rem; color: #1e3a8a; margin-bottom: 0.35rem;">Quy tắc Replay (Nghe lại đề):</h3>
+        <p style="color: #475569; font-size: 0.9rem; line-height: 1.6;">
+          Trong bài thi OPIc, mỗi câu hỏi được Ava đọc một lần và bạn có thể nhấn <strong>Replay</strong> để nghe lại <strong>đúng 1 lần</strong>. Bài thi gồm 15 câu trong tổng thời gian <strong>40 phút</strong>, không có đồng hồ đếm ngược cho từng câu nên bạn tự quản lý thời gian trả lời.</p>
+        <div class="tip-box" style="margin-top: 0.5rem;">
+          <strong>Mẹo dùng Replay:</strong> Nếu chưa nghe rõ câu hỏi (đặc biệt câu role-play có nhiều yêu cầu), hãy dùng Replay để chắc chắn bạn trả lời đúng trọng tâm. Trong lúc Ava đọc lại, bạn cũng có thêm vài giây để sắp xếp ý.</div>
+      </div>
+
+      <div>
+        <h3 style="font-size: 1.05rem; color: #1e3a8a; margin-bottom: 0.35rem;">Thời lượng nói khuyên dùng cho mỗi câu:
+        </h3>
+        <div
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.75rem; margin-top: 0.5rem;">
+          <div style="background:#f1f5f9; padding: 0.75rem 1rem; border-radius: 8px;">
+            <strong style="color: #475569;">NH (Novice High):</strong><br>
+            <span style="font-size: 0.88rem; color: #64748b;">30s – 45s / câu (trả lời ngắn gọn, đủ ý).</span>
+          </div>
+          <div style="background:#dbeafe; padding: 0.75rem 1rem; border-radius: 8px;">
+            <strong style="color: #1e40af;">IL (Intermediate Low):</strong><br>
+            <span style="font-size: 0.88rem; color: #1e3a8a;">45s – 60s / câu (4-6 câu liên kết).</span>
+          </div>
+          <div style="background:#dcfce7; padding: 0.75rem 1rem; border-radius: 8px;">
+            <strong style="color: #15803d;">IM (Intermediate Mid):</strong><br>
+            <span style="font-size: 0.88rem; color: #166534;">60s – 90s / câu (có mở - thân - kết rõ ràng).</span>
+          </div>
+          <div style="background:#fef3c7; padding: 0.75rem 1rem; border-radius: 8px;">
+            <strong style="color: #b45309;">IH (Intermediate High):</strong><br>
+            <span style="font-size: 0.88rem; color: #92400e;">90s – 120s / câu (ngữ điệu tự nhiên, trôi chảy).</span>
+          </div>
+          <div style="background:#fee2e2; padding: 0.75rem 1rem; border-radius: 8px;">
+            <strong style="color: #b91c1c;">AL (Advanced Low):</strong><br>
+            <span style="font-size: 0.88rem; color: #991b1b;">100s – 120s / câu (nói theo đoạn văn, dùng idioms).</span>
+          </div>
+          <div style="background:#f3e8ff; padding: 0.75rem 1rem; border-radius: 8px;">
+            <strong style="color: #7e22ce;">AH (Advanced High):</strong><br>
+            <span style="font-size: 0.88rem; color: #6b21a8;">120s – 150s / câu (luận bàn sâu sắc, so sánh đa
+              chiều).</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 4: Mẫu câu cứu nguy (Filler words) -->
+    <div class="note-card">
+      <h2>
+        <svg width="22" height="22" fill="none" stroke="#2563eb" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+        </svg>
+        4. Các Cụm Từ "Cứu Nguy" Khi Bị Khựng / Quên Từ Vựng
+      </h2>
+      <p style="color: #334155; line-height: 1.65; margin-bottom: 0.75rem;">
+        Quy tắc tối kỵ trong OPIc là <strong>im lặng hoàn toàn quá 5 giây</strong>. Nếu bạn đột nhiên quên ý hoặc cần
+        suy nghĩ, hãy dùng các cụm đệm (Filler Expressions) sau để giữ nhịp nói:
+      </p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0.75rem;">
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 0.75rem; border-radius: 8px;">
+          <strong style="color: #2563eb;">"Well, Ava, that's an interesting question..."</strong><br>
+          <span style="font-size: 0.85rem; color: #64748b;">(À Ava, đây là một câu hỏi rất thú vị...)</span>
+        </div>
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 0.75rem; border-radius: 8px;">
+          <strong style="color: #2563eb;">"To be honest, I haven't thought about this before, but..."</strong><br>
+          <span style="font-size: 0.85rem; color: #64748b;">(Thành thật mà nói tôi chưa nghĩ tới điều này, nhưng mà...)</span>
+        </div>
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 0.75rem; border-radius: 8px;">
+          <strong style="color: #2563eb;">"Let me see... if my memory serves me right..."</strong><br>
+          <span style="font-size: 0.85rem; color: #64748b;">(Để tôi nhớ lại xem... nếu trí nhớ của tôi đúng thì...)</span>
+        </div>
+        <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 0.75rem; border-radius: 8px;">
+          <strong style="color: #2563eb;">"How can I put it in English... you know..."</strong><br>
+          <span style="font-size: 0.85rem; color: #64748b;">(Nói bằng tiếng Anh thế nào nhỉ... bạn biết đấy...)</span>
+        </div>
+      </div>
+    </div>
+
+            <!-- Action Back Button -->
+            <div style="text-align: center; margin: 2.5rem 0;">
+              <a href="index.html?khanhopic" class="back-btn" style="font-size: 1.05rem; padding: 0.85rem 2rem;">
+                &larr; Quay Lại Hệ Thống Thi OPIc (15 Câu)
+              </a>
+            </div>
+
+  </main>
+
+</body>
+
+</html>
